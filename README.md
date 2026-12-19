@@ -177,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Ankurrr27/LeetCode-Solution/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Ankurrr27/LeetCode-Solution/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Ankurrr27/LeetCode-Solution/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2255-count-prefixes-of-a-given-string](https://github.com/Ankurrr27/LeetCode-Solution/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2301-match-substring-after-replacement](https://github.com/Ankurrr27/LeetCode-Solution/tree/master/2301-match-substring-after-replacement) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Ankurrr27/LeetCode-Solution/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/Ankurrr27/LeetCode-Solution/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
@@ -278,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Ankurrr27/LeetCode-Solution/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Ankurrr27/LeetCode-Solution/tree/master/2097-valid-arrangement-of-pairs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Ankurrr27/LeetCode-Solution/tree/master/2213-longest-substring-of-one-repeating-character) |
+| [2255-count-prefixes-of-a-given-string](https://github.com/Ankurrr27/LeetCode-Solution/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Ankurrr27/LeetCode-Solution/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Ankurrr27/LeetCode-Solution/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Ankurrr27/LeetCode-Solution/tree/master/2333-minimum-sum-of-squared-difference) |
