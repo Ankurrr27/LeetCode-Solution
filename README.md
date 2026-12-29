@@ -228,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Ankurrr27/LeetCode-Solution/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0130-surrounded-regions](https://github.com/Ankurrr27/LeetCode-Solution/tree/master/0130-surrounded-regions) |
 | [0134-gas-station](https://github.com/Ankurrr27/LeetCode-Solution/tree/master/0134-gas-station) |
+| [0136-single-number](https://github.com/Ankurrr27/LeetCode-Solution/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/Ankurrr27/LeetCode-Solution/tree/master/0137-single-number-ii) |
 | [0140-word-break-ii](https://github.com/Ankurrr27/LeetCode-Solution/tree/master/0140-word-break-ii) |
 | [0149-max-points-on-a-line](https://github.com/Ankurrr27/LeetCode-Solution/tree/master/0149-max-points-on-a-line) |
@@ -709,6 +710,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0089-gray-code](https://github.com/Ankurrr27/LeetCode-Solution/tree/master/0089-gray-code) |
+| [0136-single-number](https://github.com/Ankurrr27/LeetCode-Solution/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/Ankurrr27/LeetCode-Solution/tree/master/0137-single-number-ii) |
 | [0201-bitwise-and-of-numbers-range](https://github.com/Ankurrr27/LeetCode-Solution/tree/master/0201-bitwise-and-of-numbers-range) |
 | [0222-count-complete-tree-nodes](https://github.com/Ankurrr27/LeetCode-Solution/tree/master/0222-count-complete-tree-nodes) |
