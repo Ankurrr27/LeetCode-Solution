@@ -1,12 +1,18 @@
 class Solution {
 public:
     vector<int> twoSum(vector<int>& nums, int target) {
-        for (int i=0 ; i<nums.size() ; i++){
-            for (int j=i+1 ; j<nums.size() ; j++){
-                if(nums[i]+nums[j]==target){ return {i,j};
+        
+        int n = nums.size();
+        vector<int> ans;
+        for (int i = 0; i < n; i++) {
+            int sum = 0;
+            for (int j = i+1; j < n; j++) {
+                sum = nums[i] + nums[j];
+                if (sum == target) {
+                    ans = {i,j};
+                }
             }
         }
-        }
-        return {};
+        return ans;
     }
 };
